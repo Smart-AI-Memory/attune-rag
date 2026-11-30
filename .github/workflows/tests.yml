@@ -52,7 +52,8 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@a309ff8b426b58ec0e2a45f0f869d46889d02405 # v6.2.0
         with:
-          python-version: ${{ matrix.python-version }}
+          # The Linux 3.12 lane reads the exact patch from .python-version.
+          python-version: ${{ (runner.os != 'Linux' || matrix.python-version != '3.12') && matrix.python-version || '' }}
           cache: pip
 
       - name: Install with dev + embeddings extras
