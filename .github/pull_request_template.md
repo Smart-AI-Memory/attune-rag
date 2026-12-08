@@ -17,6 +17,8 @@
   enforce every essential gate for the approved scope. External results may inform
   human review but cannot stand in for a gate GitHub does not enforce. If approval
   or enforcement is missing, do not enroll the PR.
+  If GitHub cannot enforce the approved head and target revisions through
+  landing, do not enroll; recheck them and squash manually instead.
 - **Before and after:** Immediately before enrollment or manual merge, recheck the
   repository, PR, method, head, and actual current base. If the head or base moved,
   stop and requalify; renew any approval pinned to the old revisions. Verify the
