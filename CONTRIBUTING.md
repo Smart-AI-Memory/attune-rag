@@ -2,6 +2,8 @@
 
 ## Dev setup
 
+Use the CPython 3.12 patch in `.python-version`. From the repository root, `uv sync` creates the development environment with that interpreter.
+
 ```bash
 uv sync --extra dev && uv run pre-commit install
 ```
